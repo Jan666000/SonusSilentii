@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: e2fdabf57ff7dc244a4c3c1502dbda5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8592737963491979705
+    second: Painting 2_0
+  - first:
+      213: 4362888256244909391
+    second: Painting 2_1
+  - first:
+      213: 2688930028464604107
+    second: Painting 2_2
+  - first:
+      213: 4943912781018446333
+    second: Painting 2_3
+  - first:
+      213: 1741400828437995564
+    second: Painting 2_4
+  - first:
+      213: 8445831485974279510
+    second: Painting 2_5
+  - first:
+      213: -5439367542319811346
+    second: Painting 2_6
+  - first:
+      213: 4002094459780862345
+    second: Painting 2_7
+  - first:
+      213: 3030850369127793235
+    second: Painting 2_8
+  - first:
+      213: -9197080725245029360
+    second: Painting 2_9
+  - first:
+      213: 3096157385634444963
+    second: Painting 2_10
+  - first:
+      213: 5109037801744373202
+    second: Painting 2_11
+  - first:
+      213: -6322083220558673725
+    second: Painting 2_12
+  - first:
+      213: 64676633686649106
+    second: Painting 2_13
+  - first:
+      213: -5353651754997622602
+    second: Painting 2_14
+  - first:
+      213: -637830055900235816
+    second: Painting 2_15
+  - first:
+      213: 7177880841798499335
+    second: Painting 2_16
+  - first:
+      213: -2070460264518320787
+    second: Painting 2_17
+  - first:
+      213: -6644861449399080896
+    second: Painting 2_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 400
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Painting 2_0
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 1926
+        width: 407
+        height: 441
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1f3f9c6a98f3770800000000000000
+      internalID: 8592737963491979705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_1
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 2322
+        width: 61
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f458334e0c71c8c30800000000000000
+      internalID: 4362888256244909391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_2
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 2061
+        width: 128
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc383844d9ff05520800000000000000
+      internalID: 2688930028464604107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_3
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 2349
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df93e19fa7e4c9440800000000000000
+      internalID: 4943912781018446333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_4
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1928
+        width: 597
+        height: 427
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c202e9eb3d2ba2810800000000000000
+      internalID: 1741400828437995564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_5
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 2147
+        width: 42
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6557e421dfe953570800000000000000
+      internalID: 8445831485974279510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_6
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 2209
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4fc3d0a0c7384b0800000000000000
+      internalID: -5439367542319811346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_7
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 2183
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9811cc805bb4a8730800000000000000
+      internalID: 4002094459780862345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_8
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 2135
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35249334a5ebf0a20800000000000000
+      internalID: 3030850369127793235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_9
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 2101
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0149d210fc76d5080800000000000000
+      internalID: -9197080725245029360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_10
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 2032
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a67173fcb2c7fa20800000000000000
+      internalID: 3096157385634444963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_11
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1984
+        width: 22
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d51405dfc2f6e640800000000000000
+      internalID: 5109037801744373202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_12
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 2033
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c884268ec27348a0800000000000000
+      internalID: -6322083220558673725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_13
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1978
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21929204e07c5e000800000000000000
+      internalID: 64676633686649106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_14
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 1945
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8583cf71204b5b0800000000000000
+      internalID: -5353651754997622602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_15
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1949
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d7bffa81f8f527f0800000000000000
+      internalID: -637830055900235816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_16
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1946
+        width: 80
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c3b777894fc9360800000000000000
+      internalID: 7177880841798499335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_17
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 1941
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6df2d3fb5f3443e0800000000000000
+      internalID: -2070460264518320787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Painting 2_18
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 792
+        width: 1247
+        height: 1136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04861eeb7b5b8c3a0800000000000000
+      internalID: -6644861449399080896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Painting 2_0: 8592737963491979705
+      Painting 2_1: 4362888256244909391
+      Painting 2_10: 3096157385634444963
+      Painting 2_11: 5109037801744373202
+      Painting 2_12: -6322083220558673725
+      Painting 2_13: 64676633686649106
+      Painting 2_14: -5353651754997622602
+      Painting 2_15: -637830055900235816
+      Painting 2_16: 7177880841798499335
+      Painting 2_17: -2070460264518320787
+      Painting 2_18: -6644861449399080896
+      Painting 2_2: 2688930028464604107
+      Painting 2_3: 4943912781018446333
+      Painting 2_4: 1741400828437995564
+      Painting 2_5: 8445831485974279510
+      Painting 2_6: -5439367542319811346
+      Painting 2_7: 4002094459780862345
+      Painting 2_8: 3030850369127793235
+      Painting 2_9: -9197080725245029360
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
